@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://wmayr6mqoxph"]
+
+[ext_resource type="AudioStream" uid="uid://c0siwvqmac1bk" path="res://assets/sounds_musics/songs/Elektronomia - Energy _ Progressive House _ NCS - Copyright Free Music.mp3" id="1_4moi1"]
+[ext_resource type="Script" uid="uid://do1fpog5ndot5" path="res://assets/scripts/globals/music.gd" id="2_ett11"]
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" unique_id=1415062695]
+stream = ExtResource("1_4moi1")
+volume_db = -20.0
+autoplay = true
+script = ExtResource("2_ett11")
+
+[connection signal="finished" from="." to="." method="_on_finished"]

@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://btssid45oa1bf"]
+
+[ext_resource type="Script" uid="uid://ilxmv51mlfg8" path="res://assets/scripts/machine_part.gd" id="1_flj3w"]
+[ext_resource type="Texture2D" uid="uid://b8qllkd67nhef" path="res://icon.svg" id="1_tpfjn"]
+[ext_resource type="Texture2D" uid="uid://ta6o128j0wvl" path="res://assets/sprites/machine.png" id="2_h2tnx"]
+
+[node name="machine_part" type="Node2D" unique_id=326153897]
+position = Vector2(-4, -17)
+script = ExtResource("1_flj3w")
+
+[node name="machine" type="Sprite2D" parent="." unique_id=1610593209]
+texture = ExtResource("2_h2tnx")
+
+[node name="logo" type="Sprite2D" parent="." unique_id=1239815933]
+position = Vector2(4, -110)
+
+[node name="name_display" type="RichTextLabel" parent="." unique_id=545310253]
+offset_left = -73.0
+offset_top = -78.0
+offset_right = 82.0
+offset_bottom = -38.0
+bbcode_enabled = true
+fit_content = true
+scroll_active = false
+autowrap_mode = 0
+autowrap_trim_flags = 0
+shortcut_keys_enabled = false
+horizontal_alignment = 1
+vertical_alignment = 1
+justification_flags = 0
+
+[node name="cup_place" type="Marker2D" parent="." unique_id=1799478636]
+position = Vector2(4, 38)
+
+[node name="Sprite2D" type="Sprite2D" parent="cup_place" unique_id=397398444]
+visible = false
+position = Vector2(4, -2)
+scale = Vector2(0.625, 0.609375)
+texture = ExtResource("1_tpfjn")

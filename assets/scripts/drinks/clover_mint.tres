@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="DrinkType" format=3 uid="uid://bkaxl45yyojrg"]
+
+[ext_resource type="Script" uid="uid://de4vca0rvu0cy" path="res://assets/scripts/drink_resource.gd" id="1_g16s3"]
+[ext_resource type="Texture2D" uid="uid://dtbof34kph5lb" path="res://assets/sprites/icons/clover.png" id="2_88eul"]
+
+[resource]
+script = ExtResource("1_g16s3")
+name = "clover mint"
+sign_texture = ExtResource("2_88eul")
+data_name = "clover_mint"
+color = Color(0.5598282, 0.8285074, 0.41955674, 1)
+metadata/_custom_type_script = "uid://de4vca0rvu0cy"

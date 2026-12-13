@@ -1,0 +1,96 @@
+[gd_scene format=3 uid="uid://c5lw5u7c5p28s"]
+
+[ext_resource type="Script" uid="uid://dc6klnutgfym3" path="res://assets/scripts/tutorial.gd" id="1_h7iol"]
+[ext_resource type="Texture2D" uid="uid://da3tiv8c5w3ig" path="res://assets/sprites/backgrounds/background.png" id="2_6cufi"]
+[ext_resource type="FontFile" uid="uid://qlgfouffhrjo" path="res://assets/sprites/OSPixelSans.ttf" id="3_7k2ww"]
+[ext_resource type="Texture2D" uid="uid://dtbof34kph5lb" path="res://assets/sprites/icons/clover.png" id="4_gdqiy"]
+[ext_resource type="Texture2D" uid="uid://bfcg4kbkbex47" path="res://assets/sprites/icons/gas.png" id="5_a4qfa"]
+[ext_resource type="Texture2D" uid="uid://33ghwy2ufp4o" path="res://assets/sprites/icons/larp.png" id="6_trfbv"]
+[ext_resource type="Texture2D" uid="uid://i6x4hcx0aakg" path="res://assets/sprites/icons/grape.png" id="7_5jq4b"]
+[ext_resource type="Texture2D" uid="uid://cvk70o13kte2m" path="res://assets/sprites/icons/berry.png" id="8_k553t"]
+[ext_resource type="Texture2D" uid="uid://vnp1l42ulhuv" path="res://assets/sprites/icons/orange.png" id="9_1hahq"]
+
+[node name="Node2D" type="Node2D" unique_id=2113594150]
+script = ExtResource("1_h7iol")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1642393341]
+self_modulate = Color(0.5374015, 0.38508782, 0.25815976, 1)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -35.0
+offset_top = -89.0
+offset_right = 1149.0
+offset_bottom = 672.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_6cufi")
+
+[node name="Label" type="Label" parent="." unique_id=2138249464]
+offset_left = 510.0
+offset_top = 242.0
+offset_right = 1150.0
+offset_bottom = 641.0
+theme_override_fonts/font = ExtResource("3_7k2ww")
+theme_override_font_sizes/font_size = 100
+text = "green hat? clover mint
+red eyes? gasoline
+no tail? glarp larp
+purple piercing? grape pop
+bodybuilder? muscle berry
+epic face? orange annoyance"
+
+[node name="Label2" type="Label" parent="." unique_id=1408677346]
+offset_left = 2.0
+offset_top = -2.0
+offset_right = 973.0
+offset_bottom = 397.0
+theme_override_fonts/font = ExtResource("3_7k2ww")
+theme_override_font_sizes/font_size = 100
+text = "serve the kitties based on their appearence!"
+
+[node name="Label3" type="Label" parent="." unique_id=958854639]
+offset_left = 5.0
+offset_top = 93.0
+offset_right = 976.0
+offset_bottom = 492.0
+theme_override_fonts/font = ExtResource("3_7k2ww")
+theme_override_font_sizes/font_size = 100
+text = "move cup with A and D
+get drink with SPACEBAR
+serve with E"
+
+[node name="Button" type="Button" parent="." unique_id=317859880]
+offset_left = 27.0
+offset_top = 478.0
+offset_right = 431.0
+offset_bottom = 569.0
+theme_override_fonts/font = ExtResource("3_7k2ww")
+theme_override_font_sizes/font_size = 120
+text = "back to menu"
+
+[node name="Clover" type="Sprite2D" parent="." unique_id=1144399574]
+position = Vector2(1033, 268)
+texture = ExtResource("4_gdqiy")
+
+[node name="Gas" type="Sprite2D" parent="." unique_id=1341024033]
+position = Vector2(939, 309)
+texture = ExtResource("5_a4qfa")
+
+[node name="Larp" type="Sprite2D" parent="." unique_id=1313904268]
+position = Vector2(899, 365)
+texture = ExtResource("6_trfbv")
+
+[node name="Grape" type="Sprite2D" parent="." unique_id=2137798252]
+position = Vector2(1104, 398)
+texture = ExtResource("7_5jq4b")
+
+[node name="Berry" type="Sprite2D" parent="." unique_id=1849710785]
+position = Vector2(1111, 453)
+texture = ExtResource("8_k553t")
+
+[node name="Orange" type="Sprite2D" parent="." unique_id=960742209]
+position = Vector2(1114, 541)
+texture = ExtResource("9_1hahq")
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

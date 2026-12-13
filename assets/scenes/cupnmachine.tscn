@@ -1,0 +1,126 @@
+[gd_scene format=3 uid="uid://d0p4vnxnyaabk"]
+
+[ext_resource type="Script" uid="uid://c311gd1kgaean" path="res://assets/scripts/cupnmachine.gd" id="1_h7u5t"]
+[ext_resource type="Texture2D" uid="uid://ky5rdfrxvng3" path="res://assets/sprites/backgrounds/background2.png" id="2_bhdwb"]
+[ext_resource type="PackedScene" uid="uid://cej0kl5tsqv05" path="res://assets/scenes/customer.tscn" id="2_wiwuk"]
+[ext_resource type="AudioStream" uid="uid://d27k03ijplggd" path="res://assets/sounds_musics/sound_effects/pour.mp3" id="3_uif2w"]
+[ext_resource type="FontFile" uid="uid://qlgfouffhrjo" path="res://assets/sprites/OSPixelSans.ttf" id="4_ht1u0"]
+[ext_resource type="Texture2D" uid="uid://b3jow1e7fdf63" path="res://assets/sprites/go/go.png" id="5_ef23r"]
+[ext_resource type="Texture2D" uid="uid://dv06osx4jq36" path="res://assets/sprites/go/1.png" id="6_q1r6t"]
+[ext_resource type="Texture2D" uid="uid://dnmymp2tyb53n" path="res://assets/sprites/go/2.png" id="7_tcsuk"]
+[ext_resource type="Texture2D" uid="uid://1ci5dv8hwni7" path="res://assets/sprites/go/3.png" id="8_rcspc"]
+[ext_resource type="AudioStream" uid="uid://bat7cbe4gisob" path="res://assets/sounds_musics/sound_effects/meow.mp3" id="10_yubhd"]
+[ext_resource type="AudioStream" uid="uid://ul47lv55ba5e" path="res://assets/sounds_musics/sound_effects/yippee.mp3" id="11_qytv6"]
+[ext_resource type="AudioStream" uid="uid://ov4euexayp7r" path="res://assets/sounds_musics/sound_effects/drinking.mp3" id="12_fa3ox"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_wiwuk"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_ef23r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_q1r6t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_tcsuk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_rcspc")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="cupnmachine" type="Node2D" unique_id=1442805901]
+position = Vector2(587, 322)
+script = ExtResource("1_h7u5t")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=549333398]
+self_modulate = Color(0.5374015, 0.38508782, 0.25815976, 1)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -619.0
+offset_top = -418.0
+offset_right = 565.0
+offset_bottom = 343.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_bhdwb")
+
+[node name="machine" type="Node2D" parent="." unique_id=2101873298]
+position = Vector2(-456, 0)
+
+[node name="HBoxContainer" type="HBoxContainer" parent="machine" unique_id=842250895]
+offset_right = 40.0
+offset_bottom = 40.0
+theme_override_constants/separation = 106
+
+[node name="cup" type="Node2D" parent="." unique_id=1169329438]
+position = Vector2(-192, -97)
+
+[node name="Polygon2D" type="Polygon2D" parent="cup" unique_id=1177410039]
+position = Vector2(-5, -8)
+scale = Vector2(0.5, 0.5)
+polygon = PackedVector2Array(-58, -59, 71, -58, 47, 71, -39, 72)
+
+[node name="pour" type="AudioStreamPlayer2D" parent="cup" unique_id=311219884]
+stream = ExtResource("3_uif2w")
+
+[node name="customer" parent="." unique_id=778110602 instance=ExtResource("2_wiwuk")]
+position = Vector2(307, 110)
+scale = Vector2(3, 3)
+
+[node name="pontuation" type="Label" parent="." unique_id=284045266]
+offset_left = -524.0
+offset_top = -268.0
+offset_right = -484.0
+offset_bottom = -245.0
+theme_override_fonts/font = ExtResource("4_ht1u0")
+theme_override_font_sizes/font_size = 148
+text = "0"
+
+[node name="timer" type="Label" parent="." unique_id=1624681600]
+offset_left = -25.0
+offset_top = -268.0
+offset_right = 15.0
+offset_bottom = -180.0
+theme_override_fonts/font = ExtResource("4_ht1u0")
+theme_override_font_sizes/font_size = 175
+text = "0"
+
+[node name="321go" type="AnimatedSprite2D" parent="." unique_id=506425448]
+position = Vector2(-25, -32)
+scale = Vector2(3, 3)
+sprite_frames = SubResource("SpriteFrames_wiwuk")
+frame = 3
+frame_progress = 0.79288507
+
+[node name="ctoc" type="Timer" parent="." unique_id=1313149106]
+
+[node name="start" type="Timer" parent="." unique_id=569639324]
+
+[node name="icons" type="Node2D" parent="." unique_id=846908629]
+
+[node name="HBoxContainer" type="HBoxContainer" parent="icons" unique_id=410695228]
+offset_left = -524.0
+offset_top = 233.0
+offset_right = -368.0
+offset_bottom = 273.0
+theme_override_constants/separation = 78
+
+[node name="meow" type="AudioStreamPlayer2D" parent="." unique_id=178923704]
+stream = ExtResource("10_yubhd")
+
+[node name="yippe" type="AudioStreamPlayer2D" parent="." unique_id=1770580743]
+stream = ExtResource("11_qytv6")
+
+[node name="drinking" type="AudioStreamPlayer2D" parent="." unique_id=1446792704]
+stream = ExtResource("12_fa3ox")
+
+[node name="right_wrong" type="AudioStreamPlayer2D" parent="." unique_id=642620894]
+
+[connection signal="timeout" from="ctoc" to="." method="lost"]
+[connection signal="timeout" from="start" to="." method="_on_start_timeout"]

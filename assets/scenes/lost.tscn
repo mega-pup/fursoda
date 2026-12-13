@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://c5ev4f7dglisx"]
+
+[ext_resource type="Script" uid="uid://c6v75ecwnwab" path="res://assets/scripts/lost.gd" id="1_t3ltj"]
+[ext_resource type="Texture2D" uid="uid://da3tiv8c5w3ig" path="res://assets/sprites/backgrounds/background.png" id="2_tsc5y"]
+[ext_resource type="FontFile" uid="uid://qlgfouffhrjo" path="res://assets/sprites/OSPixelSans.ttf" id="3_l1jq6"]
+[ext_resource type="AudioStream" uid="uid://bb6aq3yjg0rvm" path="res://assets/sounds_musics/sound_effects/wompwomp.mp3" id="4_4ubnj"]
+
+[node name="lost" type="Node2D" unique_id=1610288927]
+script = ExtResource("1_t3ltj")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=513715398]
+self_modulate = Color(0.5374015, 0.38508782, 0.25815976, 1)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -42.0
+offset_top = -69.0
+offset_right = 1142.0
+offset_bottom = 692.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_tsc5y")
+
+[node name="Label" type="Label" parent="." unique_id=909930707]
+offset_left = 162.0
+offset_top = 145.0
+offset_right = 1039.0
+offset_bottom = 238.0
+theme_override_fonts/font = ExtResource("3_l1jq6")
+theme_override_font_sizes/font_size = 154
+text = "YOU GOT FIRED MUAHAHA"
+
+[node name="Button" type="Button" parent="." unique_id=1873631027]
+offset_left = 344.0
+offset_top = 362.0
+offset_right = 818.0
+offset_bottom = 490.0
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_fonts/font = ExtResource("3_l1jq6")
+theme_override_font_sizes/font_size = 214
+text = "main menu"
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=396651790]
+stream = ExtResource("4_4ubnj")
+autoplay = true
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

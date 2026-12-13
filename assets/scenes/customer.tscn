@@ -1,0 +1,101 @@
+[gd_scene format=3 uid="uid://cej0kl5tsqv05"]
+
+[ext_resource type="Script" uid="uid://jmhla2ejld4v" path="res://assets/scripts/customer.gd" id="1_28c4x"]
+[ext_resource type="Texture2D" uid="uid://dbdi7wt2atj0l" path="res://assets/sprites/cat_/tail_larp.png" id="1_l5q0i"]
+[ext_resource type="Texture2D" uid="uid://co1scqypdutha" path="res://assets/sprites/cat_/base_normal.png" id="2_sk7l7"]
+[ext_resource type="Texture2D" uid="uid://cpdm0xncwfgey" path="res://assets/sprites/cat_/arms_normal.png" id="3_ycjus"]
+[ext_resource type="Texture2D" uid="uid://gvmgfqm200au" path="res://assets/sprites/cat_/arms_strong.png" id="4_i7su1"]
+[ext_resource type="Texture2D" uid="uid://62s5c80aqayb" path="res://assets/sprites/cat_/head_normal.png" id="5_s35xt"]
+[ext_resource type="Texture2D" uid="uid://dhfc8yc3lis7a" path="res://assets/sprites/cat_/head_gasoline.png" id="6_28c4x"]
+[ext_resource type="Texture2D" uid="uid://bmtbitxx4eclo" path="res://assets/sprites/cat_/mouth_normal.png" id="7_fr0gr"]
+[ext_resource type="Texture2D" uid="uid://wyqt7ykfiwes" path="res://assets/sprites/cat_/pupil_normal.png" id="7_s35xt"]
+[ext_resource type="Texture2D" uid="uid://cttn0c8y78k0w" path="res://assets/sprites/cat_/mouth_meme.png" id="8_03b41"]
+[ext_resource type="Texture2D" uid="uid://cekjk8sutglma" path="res://assets/sprites/cat_/pupil_meme.png" id="8_28c4x"]
+[ext_resource type="Texture2D" uid="uid://bl37h4rd6fgy2" path="res://assets/sprites/cat_/hat_clover.png" id="9_fr0gr"]
+[ext_resource type="Texture2D" uid="uid://bkany5jk504cm" path="res://assets/sprites/cat_/head_purple.png" id="10_03b41"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_f2khp"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_s35xt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_28c4x")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_a3gc5"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_fr0gr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_03b41")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_lcfg3"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_s35xt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_28c4x")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_3xtai"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_ycjus")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_i7su1")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="customer" type="Node2D" unique_id=778110602]
+position = Vector2(198, 197)
+script = ExtResource("1_28c4x")
+
+[node name="tail" type="Sprite2D" parent="." unique_id=1224599358]
+texture = ExtResource("1_l5q0i")
+
+[node name="base" type="Sprite2D" parent="." unique_id=1584247299]
+texture = ExtResource("2_sk7l7")
+
+[node name="head" type="AnimatedSprite2D" parent="." unique_id=716766769]
+sprite_frames = SubResource("SpriteFrames_f2khp")
+
+[node name="mouth" type="AnimatedSprite2D" parent="." unique_id=607679756]
+sprite_frames = SubResource("SpriteFrames_a3gc5")
+
+[node name="pupil" type="AnimatedSprite2D" parent="." unique_id=956329231]
+sprite_frames = SubResource("SpriteFrames_lcfg3")
+
+[node name="hat" type="Sprite2D" parent="." unique_id=1529610036]
+visible = false
+texture = ExtResource("9_fr0gr")
+
+[node name="piercing" type="Sprite2D" parent="." unique_id=526594913]
+visible = false
+texture = ExtResource("10_03b41")
+
+[node name="arms" type="AnimatedSprite2D" parent="." unique_id=1646359981]
+sprite_frames = SubResource("SpriteFrames_3xtai")

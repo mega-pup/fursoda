@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://bcp13cfc2se6"]
+
+[ext_resource type="Script" uid="uid://miiehxiiol3u" path="res://assets/scripts/play.gd" id="1_7arvx"]
+[ext_resource type="Texture2D" uid="uid://bv171rpnfao5o" path="res://assets/sprites/backgrounds/background1.png" id="2_ejagt"]
+[ext_resource type="FontFile" uid="uid://qlgfouffhrjo" path="res://assets/sprites/OSPixelSans.ttf" id="3_wd4fx"]
+
+[node name="play" type="Node2D" unique_id=612984598]
+script = ExtResource("1_7arvx")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=641840771]
+self_modulate = Color(0.5374015, 0.38508782, 0.25815976, 1)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -18.0
+offset_top = -31.0
+offset_right = 1166.0
+offset_bottom = 730.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_ejagt")
+
+[node name="Label" type="Label" parent="." unique_id=1016063266]
+offset_left = 276.0
+offset_top = 77.0
+offset_right = 866.0
+offset_bottom = 251.0
+theme_override_fonts/font = ExtResource("3_wd4fx")
+theme_override_font_sizes/font_size = 296
+text = "FURSODA"
+
+[node name="Button" type="Button" parent="." unique_id=1007948053]
+offset_left = 194.0
+offset_top = 370.0
+offset_right = 377.0
+offset_bottom = 497.0
+theme_override_fonts/font = ExtResource("3_wd4fx")
+theme_override_font_sizes/font_size = 249
+text = "play"
+
+[node name="Button2" type="Button" parent="." unique_id=1783020132]
+offset_left = 701.0
+offset_top = 370.0
+offset_right = 884.0
+offset_bottom = 497.0
+theme_override_fonts/font = ExtResource("3_wd4fx")
+theme_override_font_sizes/font_size = 249
+text = "tutorial"
+
+[connection signal="pressed" from="Button" to="." method="play"]
+[connection signal="pressed" from="Button2" to="." method="tutorial"]

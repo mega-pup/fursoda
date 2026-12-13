@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cm2tvrjas80os"
+path="res://.godot/imported/ding ding.mp3-662b0d6aa0ad5c8ea67b0bfc451d10af.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds_musics/sound_effects/ding ding.mp3"
+dest_files=["res://.godot/imported/ding ding.mp3-662b0d6aa0ad5c8ea67b0bfc451d10af.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

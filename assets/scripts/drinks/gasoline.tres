@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="DrinkType" format=3 uid="uid://bxsxnrai00pu4"]
+
+[ext_resource type="Script" uid="uid://de4vca0rvu0cy" path="res://assets/scripts/drink_resource.gd" id="1_cttau"]
+[ext_resource type="Texture2D" uid="uid://bfcg4kbkbex47" path="res://assets/sprites/icons/gas.png" id="2_tf7we"]
+
+[resource]
+script = ExtResource("1_cttau")
+name = "gasoline"
+sign_texture = ExtResource("2_tf7we")
+data_name = "gasoline"
+color = Color(0.56078434, 0.40392157, 0, 1)
+metadata/_custom_type_script = "uid://de4vca0rvu0cy"
